@@ -1,5 +1,4 @@
 import { ArrowRight, Shield, Clock, Users } from 'lucide-react';
-import logo from '@/assets/logo.png';
 import heroBg from '@/assets/hero-bg.jpg';
 
 const Hero = () => {
@@ -15,9 +14,9 @@ const Hero = () => {
       <div className="absolute inset-0 bg-overlay-gradient" />
 
       <div className="container-custom relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="max-w-3xl">
           {/* Content */}
-          <div className="text-center lg:text-left">
+          <div className="text-center lg:text-left mx-auto lg:mx-0">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/20 rounded-full text-accent mb-6 animate-fade-up">
               <Clock size={16} />
               <span className="text-sm font-medium">+20 anos de experiência</span>
@@ -61,18 +60,6 @@ const Hero = () => {
               >
                 Nossos serviços
               </a>
-            </div>
-          </div>
-
-          {/* Logo/Visual */}
-          <div className="hidden lg:flex justify-center items-center">
-            <div className="relative">
-              <div className="absolute inset-0 bg-accent/20 rounded-full blur-3xl scale-150" />
-              <img 
-                src={logo} 
-                alt="Ativ Contabilidade" 
-                className="relative z-10 w-80 h-auto drop-shadow-2xl"
-              />
             </div>
           </div>
         </div>
