@@ -1,19 +1,30 @@
 import { Target, Eye, Heart } from 'lucide-react';
+import aboutImage from '@/assets/about-image.jpg';
 
 const About = () => {
   return (
     <section id="sobre" className="section-padding bg-secondary">
       <div className="container-custom">
-        {/* Header */}
-        <div className="text-center mb-16">
-          <span className="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
-            Quem somos
-          </span>
-          <h2 className="section-title">Sobre a Ativ Contabilidade</h2>
-          <p className="section-subtitle mx-auto">
-            Criada há mais de 20 anos com o objetivo de ser referência no atendimento contábil, 
-            oferecendo proximidade junto ao cliente com uma parceria contador × cliente auxiliando na gestão da empresa.
-          </p>
+        {/* Header with Image */}
+        <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+          <div>
+            <span className="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
+              Quem somos
+            </span>
+            <h2 className="section-title text-left">Sobre a Ativ Contabilidade</h2>
+            <p className="section-subtitle text-left">
+              Criada há mais de 20 anos com o objetivo de ser referência no atendimento contábil, 
+              oferecendo proximidade junto ao cliente com uma parceria contador × cliente auxiliando na gestão da empresa.
+            </p>
+          </div>
+          <div className="relative">
+            <img 
+              src={aboutImage} 
+              alt="Escritório de contabilidade moderno com análises financeiras" 
+              className="rounded-2xl shadow-2xl w-full object-cover"
+            />
+            <div className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-black/10" />
+          </div>
         </div>
 
         {/* Mission, Vision, Values */}

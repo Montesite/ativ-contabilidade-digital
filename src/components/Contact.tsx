@@ -1,4 +1,5 @@
 import { MapPin, Phone, Mail, Clock, Instagram } from 'lucide-react';
+import contactImage from '@/assets/contact-image.jpg';
 
 const Contact = () => {
   return (
@@ -101,8 +102,19 @@ const Contact = () => {
             </div>
           </div>
 
-          {/* CTA Card */}
-          <div className="flex flex-col justify-center">
+          {/* CTA Card with Image */}
+          <div className="flex flex-col gap-8">
+            {/* Image */}
+            <div className="relative">
+              <img 
+                src={contactImage} 
+                alt="Consultor contábil em atendimento personalizado" 
+                className="rounded-xl shadow-xl w-full h-48 object-cover"
+              />
+              <div className="absolute inset-0 rounded-xl ring-1 ring-inset ring-black/10" />
+            </div>
+            
+            {/* CTA */}
             <div className="bg-hero-gradient rounded-2xl p-8 md:p-12 text-center">
               <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
                 Pronto para simplificar sua contabilidade?
