@@ -7,6 +7,7 @@ import {
   Shield,
   CheckCircle2
 } from 'lucide-react';
+import servicesImage from '@/assets/services-image.jpg';
 
 const services = [
   {
@@ -86,19 +87,30 @@ const Services = () => {
           ))}
         </div>
 
-        {/* CTA */}
-        <div className="text-center mt-16">
-          <p className="text-muted-foreground mb-6">
-            Precisa de um serviço personalizado? Fale conosco e encontraremos a melhor solução para sua empresa.
-          </p>
-          <a
-            href="https://wa.me/5527997348313"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold transition-all duration-200 hover:bg-primary/90 hover:shadow-lg"
-          >
-            Solicitar orçamento
-          </a>
+        {/* CTA with Image */}
+        <div className="mt-16 grid lg:grid-cols-2 gap-12 items-center bg-card rounded-2xl p-8 md:p-12 border border-border">
+          <div className="relative order-2 lg:order-1">
+            <img 
+              src={servicesImage} 
+              alt="Equipe de contabilidade em reunião de trabalho" 
+              className="rounded-xl shadow-xl w-full object-cover"
+            />
+            <div className="absolute inset-0 rounded-xl ring-1 ring-inset ring-black/10" />
+          </div>
+          <div className="order-1 lg:order-2 text-center lg:text-left">
+            <h3 className="text-2xl font-semibold text-foreground mb-4">Serviço personalizado para sua empresa</h3>
+            <p className="text-muted-foreground mb-6">
+              Precisa de um serviço personalizado? Fale conosco e encontraremos a melhor solução para sua empresa.
+            </p>
+            <a
+              href="https://wa.me/5527997348313"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground rounded-lg font-semibold transition-all duration-200 hover:bg-primary/90 hover:shadow-lg"
+            >
+              Solicitar orçamento
+            </a>
+          </div>
         </div>
       </div>
     </section>
