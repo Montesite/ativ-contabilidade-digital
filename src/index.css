@@ -152,7 +152,7 @@
 
   /* Seções */
   .section-padding {
-    @apply py-20 md:py-28;
+    @apply py-12 sm:py-16 md:py-20 lg:py-28;
   }
 
   .container-custom {
