@@ -16,7 +16,7 @@ const Hero = () => {
       <div className="container-custom relative z-10">
         <div className="max-w-3xl">
           {/* Content */}
-          <div className="text-center lg:text-left mx-auto lg:mx-0">
+          <div className="text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-accent/20 rounded-full text-accent mb-6 animate-fade-up">
               <Clock size={16} />
               <span className="text-sm font-medium">+20 anos de experiência</span>
@@ -32,7 +32,7 @@ const Hero = () => {
             </h2>
 
             {/* Features */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-6 mb-10 animate-fade-up-delay-3">
+            <div className="flex flex-wrap justify-start gap-6 mb-10 animate-fade-up-delay-3">
               <div className="flex items-center gap-2 text-white/80">
                 <Shield size={20} className="text-accent" />
                 <span>Ética e transparência</span>
@@ -44,7 +44,7 @@ const Hero = () => {
             </div>
 
             {/* CTAs */}
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-up-delay-3">
+            <div className="flex flex-col sm:flex-row gap-4 justify-start animate-fade-up-delay-3">
               <a
                 href="https://wa.me/5527997348313"
                 target="_blank"
