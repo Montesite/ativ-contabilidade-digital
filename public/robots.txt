@@ -15,4 +15,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: /sitemap.xml
+Sitemap: https://ativcontabilidadeegestao.com.br/sitemap.xml
